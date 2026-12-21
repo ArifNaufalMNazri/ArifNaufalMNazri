@@ -5,9 +5,11 @@
 
 
 ## 🗒️Bio
-I'm a Malaysian high-school senior and I love exploring **embedded systems** and **software development** to bring life to my ideas.💡
+I'm a Malaysian high-school graduate and I love exploring **embedded systems** and **software development** to bring life to my ideas.💡
 
 I enjoy building projects that inlude either **hardware**, **software** or both - ranging from arduino robots and systems to programming experiments to expand what I know. 🤩
+
+I'm currently focused more on software development and web dev.
 
 ## Stats
 
@@ -25,11 +27,11 @@ I enjoy building projects that inlude either **hardware**, **software** or both 
 ## My projects
 <div align="center">
 
-| 🤖 Prototype AI: N From Murder Drones | 🚓 Serial Sweeper-Car(Ca-R-oomba)| 🦿 Walker |
+| 🤖 Prototype AI: N From Murder Drones | 🚓 Serial Sweeper-Car(Ca-R-oomba)| 💎 DiscoverHiddenGems|
 |:--------------------------:|:---------------------------------:|:---------------------------------:|
-|<img width= "500" height="330" alt="image" src="https://github.com/ArifNaufalMNazri/Prototype-AI-Companion-based-on-N-from-Murder-Drones/blob/main/Media/FinalNGIF.gif" />|<img src="https://github.com/ArifNaufalMNazri/Flet-Arduino-Sweeper-Car--Ca-R-oomba/blob/main/images/sweeper-top-view.gif" height=330 width=250>| <img width="330" height="330" alt="image" src="https://github.com/ArifNaufalMNazri/Walker/blob/main/media/robotImages/RobotWalkingVideo%20-%20Made%20with%20Clipchamp%20(1).gif" /> |
-| Responsive AI agent. <br> **Tech:** Python | Ca-R-oomba. <br> **Tech:** C++, Python, Flet | Experimental Walking Robot. <br> **Tech:** C++, Arduino|
-| **Link**: [Prototype AI: N from MuderDrones](https://github.com/ArifNaufalMNazri/Prototype-AI-Companion-based-on-N-from-Murder-Drones/tree/main) | **Link**: [Flet Arduino Sweeper Car--(Ca-R-oomba)](https://github.com/ArifNaufalMNazri/Flet-Arduino-Sweeper-Car--Ca-R-oomba/tree/main) | **Link**: [Walker](https://github.com/ArifNaufalMNazri/Walker) |
+|<img width= "500" height="330" alt="image" src="https://github.com/ArifNaufalMNazri/Prototype-AI-Companion-based-on-N-from-Murder-Drones/blob/main/Media/FinalNGIF.gif" />|<img src="https://github.com/ArifNaufalMNazri/Flet-Arduino-Sweeper-Car--Ca-R-oomba/blob/main/images/sweeper-top-view.gif" height=330 width=250>| <a href = 'https://discover-hidden-gems.vercel.app'><img width="330" height="330" alt="image" src="https://github.com/ArifNaufalMNazri/DiscoverHiddenGems/blob/main/app/icon.png" /></a> |
+| Responsive AI agent. <br> **Tech:** Python | Ca-R-oomba. <br> **Tech:** C++, Python, Flet | Website for discovering hidden gems in media. <br> **Tech:** Next.js, Typescript. Vercel <br>Click this link or the image above to go to my website: <a href = 'https://discover-hidden-gems.vercel.app'>https://discover-hidden-gems.vercel.app</a>|
+| **Link**: [Prototype AI: N from MuderDrones](https://github.com/ArifNaufalMNazri/Prototype-AI-Companion-based-on-N-from-Murder-Drones/tree/main) | **Link**: [Flet Arduino Sweeper Car--(Ca-R-oomba)](https://github.com/ArifNaufalMNazri/Flet-Arduino-Sweeper-Car--Ca-R-oomba/tree/main) | **Link**: [DiscoverHiddenGems](https://github.com/ArifNaufalMNazri/DiscoverHiddenGems/tree/main) |
 
 </div>
 
